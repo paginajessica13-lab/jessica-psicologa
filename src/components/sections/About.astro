@@ -1,6 +1,7 @@
 ---
 import { alts, images, professional } from '@/data/site'
 import Blob from '../ui/Blob.astro'
+import CertBranch from '../ui/CertBranch.astro'
 import Chips from '../ui/Chips.astro'
 import SectionHeader from '../ui/SectionHeader.astro'
 
@@ -21,11 +22,6 @@ const reasons = [
 // Los tres colores del motivo de marca, uno por razón
 const dots = ['bg-mint-strong', 'bg-yellow-strong', 'bg-pink-strong']
 
-// Agrupadas por año (ya vienen de la más reciente a la más antigua)
-const years = [...new Set(professional.certifications.map((c) => c.year))].map((year) => ({
-  year,
-  names: professional.certifications.filter((c) => c.year === year).map((c) => c.name),
-}))
 // Las dos filas comparten columnas: la foto queda sobre las razones y la presentación sobre las certificaciones
 const columns = 'grid md:grid-cols-[0.85fr_1.15fr] md:gap-x-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-x-16'
 ---
@@ -93,22 +89,7 @@ const columns = 'grid md:grid-cols-[0.85fr_1.15fr] md:gap-x-12 lg:grid-cols-[0.8
 
       <div>
         <h3 class="text-2xl font-medium text-foreground">Certificaciones</h3>
-        <dl class="mt-3 divide-y divide-foreground/10">
-          {
-            years.map((y) => (
-              <div class="grid grid-cols-[3.25rem_1fr] gap-x-4 py-3.5">
-                <dt class="font-heading text-lg leading-6 font-medium text-primary-strong">{y.year}</dt>
-                <dd>
-                  <ul class="space-y-2">
-                    {y.names.map((name) => (
-                      <li class="text-base leading-6 text-balance text-foreground">{name}</li>
-                    ))}
-                  </ul>
-                </dd>
-              </div>
-            ))
-          }
-        </dl>
+        <CertBranch items={professional.certifications} class="mt-6" />
       </div>
     </div>
   </div>

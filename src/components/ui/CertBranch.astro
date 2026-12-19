@@ -1,0 +1,84 @@
+---
+/**
+ * Certificaciones como una rama que crece: cada una es una hoja, la base es la más antigua y la yema
+ * de arriba es la punta que sigue creciendo. Mismo lenguaje que Branch.astro y la rama de reseñas.
+ * Sin JS: cada fila dibuja su tramo de tallo, desde su nudo hasta el de la siguiente.
+ */
+interface Props {
+  /** De la más reciente a la más antigua */
+  items: readonly { name: string; year: number }[]
+  class?: string
+}
+const { items, class: className = '' } = Astro.props
+
+// Los tres colores del motivo de marca: dos hojas seguidas nunca comparten color
+const tones = ['var(--color-mint)', 'var(--color-yellow)', 'var(--color-pink)']
+---
+
+<ul class:list={['cert-branch', className]}>
+  {
+    items.map((c, i) => (
+      <li>
+        <svg class="stem" viewBox="0 0 50 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path d="M25 0 C30 35 20 65 25 100" vector-effect="non-scaling-stroke" />
+        </svg>
+        <svg class="leaf" viewBox="0 0 50 40" aria-hidden="true" focusable="false">
+          {i === 0 && (
+            <>
+              <path class="shoot" d="M25 32 C23.6 22 26.5 14 25 4" />
+              <circle cx="25" cy="3" r="3.5" />
+            </>
+          )}
+          <g transform={`translate(25 32) ${i % 2 ? 'scale(-1 1) ' : ''}rotate(-34)`}>
+            <path class="blade" d="M0 0 C4 -12 17 -16 30 -6 C23 5 9 8 0 0 Z" style={`fill:${tones[i % tones.length]}`} />
+            <path d="M0 0 C8 -3.4 15 -5 22 -5.2" />
+          </g>
+        </svg>
+        <p class="text-base leading-6 font-medium text-balance text-foreground">{c.name}</p>
+        <p class="font-heading text-base leading-6 text-primary-strong">{c.year}</p>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .cert-branch {
+    --rama: color-mix(in srgb, var(--color-primary) 60%, var(--color-lavender));
+    --nudo: 1.5rem; /* altura del nudo dentro de cada fila */
+  }
+  li {
+    position: relative;
+    padding: 0 0 1.25rem 3.625rem;
+  }
+  svg {
+    position: absolute;
+    left: 0;
+    width: 3.125rem;
+    overflow: visible;
+    fill: none;
+    stroke: var(--rama);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    pointer-events: none;
+  }
+  .stem {
+    top: var(--nudo);
+    height: 100%;
+    stroke-width: 2;
+  }
+  li:last-child .stem {
+    height: calc(100% - var(--nudo));
+  }
+  .leaf {
+    top: calc(var(--nudo) - 2rem);
+    height: 2.5rem;
+  }
+  .shoot {
+    stroke-width: 2;
+  }
+  circle {
+    fill: var(--rama);
+    stroke: none;
+  }
+</style>
