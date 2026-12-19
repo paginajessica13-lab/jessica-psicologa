@@ -27,7 +27,7 @@ const years = [...new Set(professional.certifications.map((c) => c.year))].map((
   names: professional.certifications.filter((c) => c.year === year).map((c) => c.name),
 }))
 // Las dos filas comparten columnas: la foto queda sobre las razones y la presentación sobre las certificaciones
-const columns = 'grid md:grid-cols-[0.85fr_1.15fr] md:gap-x-12 lg:gap-x-16'
+const columns = 'grid md:grid-cols-[0.85fr_1.15fr] md:gap-x-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-x-16'
 ---
 
 <section id="sobre-mi" class="section overflow-x-clip bg-background" aria-labelledby="sobre-mi-titulo">
@@ -101,7 +101,7 @@ const columns = 'grid md:grid-cols-[0.85fr_1.15fr] md:gap-x-12 lg:gap-x-16'
                 <dd>
                   <ul class="space-y-2">
                     {y.names.map((name) => (
-                      <li class="text-base leading-6 text-pretty text-foreground">{name}</li>
+                      <li class="text-base leading-6 text-balance text-foreground">{name}</li>
                     ))}
                   </ul>
                 </dd>
