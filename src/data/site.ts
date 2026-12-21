@@ -121,7 +121,7 @@ const consultorio = { lat: 9.9276749, lng: -84.0679643 }
 
 export const google = {
   rating: '5,0',
-  reviewCount: 33,
+  reviewCount: 34,
   mapsUrl: 'https://maps.google.com/?cid=15237655901878390056',
   /** Indicaciones en Google Maps hasta el consultorio (el perfil de Jessica no ofrece "Cómo llegar") */
   directionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${consultorio.lat},${consultorio.lng}`,
