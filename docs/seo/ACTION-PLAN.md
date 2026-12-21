@@ -1,6 +1,6 @@
 # Plan de acción SEO / GEO
 
-Actualizado: 19 de diciembre de 2026
+Actualizado: 20 de diciembre de 2026
 
 ## Crítico
 - [ ] **Redirigir el sitio viejo** (`psicologajessicaramirezcr.com`, en Netlify). **Bloqueado:** quien lo administra no responde.
@@ -10,6 +10,8 @@ Actualizado: 19 de diciembre de 2026
 - [ ] Mantener pagado el dominio viejo al menos un año.
 
 ## Alto: esta semana
+- [ ] Después de publicar los títulos nuevos, solicitar en Search Console, **una sola vez**, la indexación del inicio, de la página de ansiedad y de la página en línea.
+- [ ] No volver a cambiar los títulos durante 3 o 4 semanas después de publicarlos.
 - [ ] Solicitar indexación de las 4 páginas principales en Search Console y en Bing.
 - [ ] Crear perfiles en **Psychology Today Costa Rica** y **Psicología y Mente**, con el mismo nombre, teléfono, dirección y enlace al sitio. Revisar costo antes de contratar.
 - [ ] Perfil de Google: enlazar el sitio, nombre con tilde, servicios, 10+ fotos. Decidir si se muestra la dirección.
@@ -30,6 +32,10 @@ Actualizado: 19 de diciembre de 2026
 - Páginas de **depresión**, **duelo** y **estrés postraumático**.
 
 ## Hecho
+- [x] 20/12/2026, a partir de `COMPETENCIA.md`:
+  - Títulos nuevos en el inicio, ansiedad y en línea; "online" en las descripciones del inicio y de la página en línea.
+  - Página en línea: pregunta "¿Es lo mismo terapia online que terapia en línea?" y H2 "¿Cómo funciona la terapia online?".
+  - Pie de página: enlace al inicio con el texto "Psicóloga clínica en San José" y "terapia online para todo el país".
 - [x] Cloudflare: **Email Address Obfuscation** apagado; el correo se lee en las 5 páginas.
 - [x] Favicon e íconos servidos desde el propio sitio.
 - [x] `lastmod` quitado del sitemap.

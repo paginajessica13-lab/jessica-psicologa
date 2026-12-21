@@ -147,4 +147,14 @@ La terapia individual tiene un valor de ₡33.000 por sesión y la de pareja o f
 
 ---
 
+## 6. Textos nuevos (20 de diciembre de 2026)
+
+**Página de terapia en línea, primera pregunta frecuente**
+- **¿Es lo mismo terapia online que terapia en línea?** Sí. Terapia online, en línea o virtual es lo mismo: sesiones por videollamada, normalmente por Google Meet, con el mismo enfoque y la misma confidencialidad que en el consultorio.
+
+**Pie de página, en todas las páginas**
+Psicóloga clínica en San José, Costa Rica. Terapia individual y de pareja en Barrio González Lahmann, y terapia online para todo el país.
+
+---
+
 ¡Muchas gracias! Con su aprobación publico el sitio.

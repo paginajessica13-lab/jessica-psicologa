@@ -44,4 +44,11 @@ Hola, Jessica. El sitio ya está casi listo. Para que aparezca entre los primero
 
 28. **Línea de apoyo:** además del 9-1-1, ¿quiere publicar alguna línea de apoyo emocional? Solo la agregaría con su aprobación y verificando que el número esté vigente.
 
+## Preguntas nuevas (20 de diciembre de 2026)
+
+29. **Idoneidad mental:** ¿Haces evaluaciones de idoneidad mental (EIMCAI para centros infantiles o EIMPSA para adopción)? ¿Cuánto cobras?
+30. **Terapia familiar:** ¿Das terapia familiar como servicio aparte?
+31. **Costarricenses en el exterior:** ¿Atiendes en línea a costarricenses que viven fuera del país?
+32. **Formas de pago:** ¿Qué formas de pago aceptas (SINPE Móvil, transferencia, tarjeta)?
+
 ¡Muchas gracias! Con estas respuestas termino de ajustar el sitio.

@@ -4,10 +4,10 @@ import { prices } from './site'
 export const seo = {
   inicio: {
     path: '/',
-    title: 'Jessica Ramírez | Psicóloga en San José | Terapia en línea',
+    title: 'Psicóloga en San José y online | Jessica Ramírez B.',
     description:
       // "desde ₡33.000": apunta a "psicólogos Costa Rica precios" y "cuánto cuesta un psicólogo en Costa Rica"
-      `Psicóloga clínica en San José para adultos y parejas. Terapia presencial y en línea desde ${prices.individual}. 5,0 ★ en Google. Escríbeme por WhatsApp.`,
+      `Psicóloga clínica en San José para adultos y parejas. Terapia presencial y online desde ${prices.individual}. 5,0 ★ en Google. Escríbeme por WhatsApp.`,
   },
   pareja: {
     path: '/terapia-de-pareja-san-jose',
@@ -17,16 +17,16 @@ export const seo = {
   },
   ansiedad: {
     path: '/psicologa-ansiedad-estres-san-jose',
-    title: 'Ansiedad y estrés: psicóloga en San José | Jessica Ramírez',
+    title: 'Terapia para ansiedad y estrés en San José | Jessica Ramírez',
     description:
       'Terapia para ansiedad, estrés y ataques de pánico con enfoque cognitivo conductual. Presencial en San José o en línea.',
   },
   enLinea: {
     path: '/terapia-psicologica-en-linea-costa-rica',
     // "psicólogo(s) en Costa Rica" (~1.900/mes): la página en línea es la que atiende a todo el país
-    title: 'Psicóloga en línea en Costa Rica | Jessica Ramírez',
+    title: 'Psicóloga online en Costa Rica | Jessica Ramírez',
     description:
-      'Sesiones de psicología en línea para todo Costa Rica. Psicóloga colegiada (10831), enfoque cognitivo conductual. Agenda por WhatsApp.',
+      'Terapia psicológica online para todo Costa Rica, por videollamada. Psicóloga colegiada (10831), enfoque cognitivo conductual. Agenda por WhatsApp.',
   },
   privacidad: {
     path: '/privacidad',

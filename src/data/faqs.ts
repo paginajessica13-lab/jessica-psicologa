@@ -98,6 +98,10 @@ export const ansiedadFaqs: Faq[] = [
 
 export const enLineaFaqs: Faq[] = [
   {
+    question: '¿Es lo mismo terapia online que terapia en línea?',
+    answer: `Sí. Terapia online, en línea o virtual es lo mismo: sesiones por videollamada${session.plataforma ? `, normalmente por ${session.plataforma}` : ''}, con el mismo enfoque y la misma confidencialidad que en el consultorio.`,
+  },
+  {
     question: '¿La terapia en línea funciona igual que la presencial?',
     answer:
       'Usamos el mismo enfoque y las mismas herramientas. Lo importante es contar con un espacio privado y una buena conexión.',
